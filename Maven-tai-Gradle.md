@@ -4,9 +4,9 @@
 
 ### [Vaihtoehto 1] Gradle, Travis ja Codecov
 
-Gradlen, travisin ja jacocon avulla saat testikattavuuden näkymään codecovissa suoraan `git push` jälkeen, tässä [esimerkki](https://codecov.io/gh/rovaniemi/visumap). Käytännössä kun pushaat projektisi githubiin huomaa travis että projektiisi on tullut muutoksia. Travis lataa projektin itselleen ja ajaa sen gradlen avulla. Testien ajon yhteydessä travis tekee jacoco testiraportit. Jos kaikki testit menee läpi lähettää travis nämä raportit automaattisesti eteenpäin codecoville, josta raportit on nähtävissä.
+Gradlen, travisin ja jacocon avulla saat testikattavuuden näkymään codecovissa suoraan `git push` jälkeen, tässä [esimerkki](https://codecov.io/gh/rovaniemi/visumap). Käytännössä kun pushaat projektisi githubiin huomaa travis että projektiisi on tullut muutoksia. Travis lataa projektin itselleen githubista ja ajaa sen gradlen avulla. Testien ajon yhteydessä travis tekee jacoco testiraportit. Jos kaikki testit menee läpi lähettää travis nämä raportit automaattisesti eteenpäin codecoville. Tämän jälkeen raportit on nähtävissä codecovissa.
 
-Tämä onnistuu seuraavalla tavalla
+Tämä onnistuu seuraavalla tavalla. (Onnistuu vaikka projekti olisi ennen ollut Mavenin alla.)
 
  * Asenna [gradle](https://gradle.org/).
  * Mene komentorivillä projektisi juureen (kansio missä on src ja test -kansiot).  Tämän jälkeen kirjoita taikasanat `gradle init`.
@@ -47,7 +47,9 @@ after_success:
 ```
 * Tämän jälkeen ei tarvitse enää erikseen luoda testidokumentaatiota, vaan se on kaikkien luettavissa heti `git push` jälkeen.
 
-* Lisää tietoa gradlesta saa heidän [kotisivuiltaan](https://gradle.org/), jos ilmenee kysyttävää lähetä sähköpostia tai käytä [stackoverflowta](https://stackoverflow.com/)
+* Jos haluat käyttää gradlea netbeanssin sisällä asenna netbeanssiin [gradle support plugin](http://plugins.netbeans.org/plugin/44510/gradle-support)
+
+* Lisää tietoa gradlesta saa heidän [kotisivuiltaan](https://gradle.org/), jos ilmenee kysyttävää lähetä sähköpostia minulle tai käytä [stackoverflowta](https://stackoverflow.com/)
 
 ### [Vaihtoehto 2] Maven ja PIT
 
