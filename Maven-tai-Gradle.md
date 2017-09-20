@@ -59,7 +59,7 @@ Projekti luodaan normaalisti NetBeansin **New Project**-nappulasta. Nyt kuitenki
 
 Sivulla **Name and Location** kannattaa antaa ohjelmalle hyvä ja kuvaava nimi. Aseta **Project Location**:ksi Git-repositoriosi polku (omalle koneellesi luotu repositoriokansio, josta pushit ja commitit tehdään). Myös **Group id** täytyy vaihtaa ohjelman nimen mukaiseksi tai ainakin joksikin muuksi kuin _com.mycompany.enterprising.domain_ , ja se pitää kirjoittaa **pienillä kirjaimilla**. Tämä on tärkeää mutaatiotestauksen toiminnan kannalta. GroupId muuttaa ohjelman vakiopakkauksen nimen.
 
-Maven ei eroa "normaalista" Java-projektista kovinkaan paljoa. Suurin ero on pom.xml-tiedosto joka kuvaa xml:nä projektin riippuvuudet eri kirjastoista. Lisäämme sinne valmiiksi muutaman testausta auttavan kirjaston, mutta jos aiot käyttää itse jotain apukirjastoja, ne voidaan lisätä tänne myös. Käy kopioimassa kaikki tekemäsi luokat ja koodi nyt maven projektiisi.
+Maven ei eroa "normaalista" Java-projektista kovinkaan paljoa. Suurin ero on pom.xml-tiedosto joka kuvaa xml:nä projektin riippuvuudet eri kirjastoista. Lisäämme sinne valmiiksi muutaman testausta auttavan kirjaston. Käy kopioimassa kaikki tähän mennessä tekemäsi luokat ja koodi nyt maven projektiisi.
 
 Nyt projektisi pom.xml:n pitäisi näyttää jotakuinkin seuraavalta:
 ``` xml
@@ -194,7 +194,7 @@ Lainaus Pit-testien sijainnista:
 
 > Raportista näet mitkä mutantit jäävät henkiin.
 
-Kun lisäät pit-raportin viikkopalautukseen, siirrä koko aikaleimakansio target/pit-reports/-hakemistosta _dokumentaatio/pit/_-kansioon.
+Raportteja ei tarvi lisätä viikkopalautukseen, ja oikeastaan koko target -kansio kannattaa lisätä .gitignore tiedostoon, jottei se tule palautukseen mukaan. Tärkeintä on että se joka lataa projektisi voi luoda raportit itselleen omalla koneella.
 
 ### Pitin konfigurointi
 Pit-testaukseen voi suhteellisen helposti määrittää, mitkä luokat testataan. Jos tavoittelee 100% mutanttien tappamista, tai muuten vaan nätimpää dokumentaatiota, voi näin jättää muun muassa käyttöliittymän ja main-luokan pois mutaatiotestauksesta.
