@@ -56,7 +56,7 @@
 
 ## Demotilaisuus
 
-* Ajankohta ilmoitetaan myöhemmin.
+* **Torstaina 12.10 klo 16.15-18.00**
 * Ota yhteyttä ohjaajaan jos et pääse paikalle.
 
 # LOPULLINEN PALAUTUS sunnuntaina 22.10. klo 23.59
