@@ -21,7 +21,7 @@ IRC ja Telegram kanavat on [sillattu](https://github.com/FruitieX/teleirc) keske
 * Ohjausaikoihin voi tulla muutoksia
 
 ## Demotilaisuus
-Ilmoitetaan myöhemmin. Demotilaisuus on kaikille pakollinen. Ilmoita ohjaajalle jos et pääse demotilaisuuteen.
+Demotilaisuus luokassa B222 12.10 klo 16.15-18
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
